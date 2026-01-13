@@ -32,7 +32,18 @@ console.log(typeof undefVar);
 let nullVar=null;
 console.log(typeof nullVar);
 
-//6.Symbol
+//6.Symbol :-used to create uniue identifier
+
+var countryName=Symbol();
+
+let productDetails={
+    mobName:'One Plus',
+    mobId:1212,
+    [countryName]:'china'
+};
+
+console.log(productDetails);
+console.log(productDetails[countryName]);
 
 
 
@@ -62,6 +73,11 @@ console.log(empDetails);
 let fruits=["Apple","Banana","Mango","Orange"];
 let fruitsAndPrices=["Apple",40,"Banana",50,"Mango",60,"Orange",70];
 let fruitsAndPricesAndAvailability=["Apple",40,true,"Banana",50,true,"Mango",60,false,"Orange",70,false];
+
+
+//print banan
+
+console.log(fruits[1]);
 
 
 
